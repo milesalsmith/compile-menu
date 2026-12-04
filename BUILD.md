@@ -1,5 +1,11 @@
 # compile.menu — Build Plan (final, v0.3)
 
+> **Superseded historical plan. Not current instructions.**
+> The Anthropic API key and the scaffold steps below were abandoned.
+> Extraction is Workers AI. Read [`README.md`](README.md), [`AGENTS.md`](AGENTS.md),
+> and [`docs/OPERATIONS.md`](docs/OPERATIONS.md). Do not copy secrets or
+> architecture from this file into the running system.
+
 A decision compiler for restaurant menus. The engine is real ID3-style
 information-gain induction — question order is computed, not designed.
 Deployed on Cloudflare Workers at **compile.menu**.

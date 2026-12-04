@@ -1,0 +1,12 @@
+---
+description: Point agents at the repository-owned engineering standard
+alwaysApply: true
+---
+
+# Session standard
+
+Product constraints stay in `000-project.mdc`. The provider-neutral lifecycle, the seven working commands, and the handover live in `AGENTS.md` and `docs/STATUS.md`.
+
+Read those two files at the start of an engineering session. Do not copy them into this rule.
+
+Cursor rules and hooks are convenience layers. They do not replace `AGENTS.md`, and they do not authorise a production deploy.

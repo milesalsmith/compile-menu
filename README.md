@@ -177,6 +177,22 @@ the project's *only* probabilistic step.
 
 Historical build notes (including earlier Anthropic-oriented plans) live in
 [`BUILD.md`](BUILD.md) and are left as context, not current instructions.
+That file is superseded. Do not follow it.
+
+## Project docs
+
+Engineering handover and agent entry, independent of any one coding tool:
+
+- [`AGENTS.md`](AGENTS.md) — how to work in this repo, including the session lifecycle
+- [`docs/STATUS.md`](docs/STATUS.md) — where work stands
+- [`docs/VISION.md`](docs/VISION.md) — intent and non-goals
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — what is implemented
+- [`docs/DECISIONS.md`](docs/DECISIONS.md) — index of accepted decisions
+- [`docs/OPERATIONS.md`](docs/OPERATIONS.md) — run, test, deploy, bindings
+- [`docs/ROADMAP.md`](docs/ROADMAP.md) — committed work versus ideas
+
+Product constraints the agent must not relitigate live in
+[`.cursor/rules/000-project.mdc`](.cursor/rules/000-project.mdc).
 
 ## License
 
